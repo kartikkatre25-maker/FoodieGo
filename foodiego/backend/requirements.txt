@@ -9,4 +9,4 @@ Werkzeug>=3.0.1
 simple-websocket>=1.0.0
 Pillow>=10.2.0
 python-dotenv>=1.0.1
-guicorn
+gunicorn
